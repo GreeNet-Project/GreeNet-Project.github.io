@@ -1,0 +1,19 @@
+---
+layout: page
+title: Team
+permalink: /team/
+---
+
+- Róża Goścień -- Principal Investigator
+
+![](https://kssk.pwr.edu.pl/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBc0FCIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--8b6946821711e2eb8f48e27dd83c94ada90b042c/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQWdBQmFRSUFBUT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--d5747b9ff48154c0c2677c7adcfd4854aa083848/p2_scholar.jpg)
+
+- Aleksandra Knapińska -- Investigator
+
+![](https://kssk.pwr.edu.pl/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaDRDIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--b7c031c2488d709c8e7356e3198b2289ce26f3ab/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQWdBQmFRSUFBUT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--d5747b9ff48154c0c2677c7adcfd4854aa083848/IMG_0408.jpg)
+
+<!--
+- Katarzyna Duszyńska -- PhD Student
+
+![](https://kssk.pwr.edu.pl/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0lFIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--ff6d501f6c9ed43ec0494121c31a329ee722aa12/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQWdBQmFRSUFBUT09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--aac4dfd0c8ff0424730b42924e94ea2f5e79d83f/Zrzut%20ekranu%202026-01-21%20o%2014.22.40.png)
+-->
